@@ -4,10 +4,10 @@
 
 Connect another vault or a local folder and work with its notes from the Obsidian File Explorer you already use. Each connection appears as a card. Opening a linked note takes you to the original file.
 
-[Download Easy Vaults 0.1.6](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.6) · [File Explorer](#file-explorer) · [Compatibility and limits](#compatibility-and-limits)
+[Download Easy Vaults 0.1.7](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.7) · [File Explorer](#file-explorer) · [Compatibility and limits](#compatibility-and-limits)
 
 > [!IMPORTANT]
-> Easy Vaults runs in Obsidian Desktop for Windows on fixed local NTFS drives. The minimum and tested Obsidian version for 0.1.6 is **1.15.1**.
+> Easy Vaults runs in Obsidian Desktop for Windows on fixed local NTFS drives. The minimum and tested Obsidian version for 0.1.7 is **1.15.1**.
 
 ## File Explorer
 
@@ -22,7 +22,7 @@ Connect another vault or a local folder and work with its notes from the Obsidia
 
 ### Install
 
-1. Download `main.js`, `manifest.json`, and `styles.css` from the [0.1.6 release](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.6).
+1. Download `main.js`, `manifest.json`, and `styles.css` from the [0.1.7 release](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.7).
 2. Put the three files directly in `.obsidian/plugins/easy-vaults/` inside the vault. If you use a custom Obsidian configuration folder, use its `plugins/easy-vaults/` directory.
 3. Open **Settings → Community plugins** and enable **Easy Vaults**.
 
@@ -60,6 +60,8 @@ Adjust the card height, border, icon and accent in **Appearance**. The backgroun
 ### Resources
 
 Choose a local folder in **Resources**. Connect the same folder in a second vault to share presets, icons, patterns and backgrounds. Each vault still chooses its own default preset. Built-in resources have a lock. You can rename or remove your own items. Removing a shared preset leaves the cards that already use it as they are.
+
+If both Recovery copies and your Easy Vaults settings are gone, choose the same resource folder again. Easy Vaults can offer to restore the shared default that this vault saved in the library. A vault whose path has changed may need to select its preset again.
 
 <details>
 <summary>Browse the Resource catalog</summary>
@@ -109,6 +111,7 @@ The separate **Recovery** tab covers local drafts, interrupted source changes an
 | Registered vaults | Easy Vaults reads `%APPDATA%\Obsidian\obsidian.json` to list vaults and check for overlapping paths. |
 | Imported settings | The plugin reads the selected vault's configuration and writes the approved changes to the current vault. The backup stays in the current plugin folder. |
 | Shared resources | The plugin reads and writes assets in the local folder you select. A custom card background requires a connected and available library. |
+| Shared default | Optionally stored in the selected library under `.easy-vaults-library/vault-defaults/`. The record contains the shared preset ID. Its filename uses a hash of the vault path, and the record does not include the path itself. |
 | Recovery records | `<configDir>/easy-vaults-recovery/connections.json` and `%LOCALAPPDATA%\Easy Vaults`. Records contain absolute paths, including the library path if configured, and can be included in configuration backups. |
 | Recovery drafts | `%LOCALAPPDATA%\Easy Vaults\recovery`. Drafts can contain note text. |
 
