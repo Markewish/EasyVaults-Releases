@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" role="img" aria-labelledby="title">
+  <title id="title">Main vault opens the original Project Atlas note through a linked folder</title>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.25" fill="#bfa0ff" opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="200" rx="20" fill="#211a31"/>
+  <path d="M305 100h46m-8-8 8 8-8 8m261-8h46m-8-8 8 8-8 8" fill="none" stroke="#c9adff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="42" y="50" width="255" height="100" rx="13" fill="#302640" stroke="#77648f"/>
+  <rect x="357" y="50" width="240" height="100" rx="13" fill="#42325d" stroke="#b18bec"/>
+  <rect x="358" y="51" width="238" height="98" rx="12" fill="url(#dots)"/>
+  <rect x="657" y="50" width="261" height="100" rx="13" fill="#2a3440" stroke="#7fa4b3"/>
+  <g font-family="Segoe UI, system-ui, sans-serif" text-anchor="middle" fill="#fffaff">
+    <g font-size="28" font-weight="600">
+      <text x="170" y="93">Main vault</text>
+      <text x="477" y="93">Linked folder</text>
+      <text x="787" y="93">Original note</text>
+    </g>
+    <g font-size="21" fill="#ded2ec">
+      <text x="170" y="125">C: drive</text>
+      <text x="477" y="125">Project Atlas</text>
+      <text x="787" y="125">D: drive</text>
+    </g>
+  </g>
+</svg>
