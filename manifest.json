@@ -1,7 +1,7 @@
 {
   "id": "easy-vaults",
   "name": "Easy Vaults",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "minAppVersion": "1.15.1",
   "description": "Connect other vaults and local Windows folders to your current vault, so you can work with their files from one File Explorer.",
   "author": "MarkTechArt",

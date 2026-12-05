@@ -4,10 +4,10 @@
 
 Connect another vault or a local folder and work with its notes from the Obsidian File Explorer you already use. Each connection appears as a card. Opening a linked note takes you to the original file.
 
-[Download Easy Vaults 0.1.5](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.5) · [File Explorer](#file-explorer) · [Compatibility and limits](#compatibility-and-limits)
+[Download Easy Vaults 0.1.6](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.6) · [File Explorer](#file-explorer) · [Compatibility and limits](#compatibility-and-limits)
 
 > [!IMPORTANT]
-> Easy Vaults runs in Obsidian Desktop for Windows on fixed local NTFS drives. The minimum and tested Obsidian version for 0.1.5 is **1.15.1**.
+> Easy Vaults runs in Obsidian Desktop for Windows on fixed local NTFS drives. The minimum and tested Obsidian version for 0.1.6 is **1.15.1**.
 
 ## File Explorer
 
@@ -22,7 +22,7 @@ Connect another vault or a local folder and work with its notes from the Obsidia
 
 ### Install
 
-1. Download `main.js`, `manifest.json`, and `styles.css` from the [0.1.5 release](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.5).
+1. Download `main.js`, `manifest.json`, and `styles.css` from the [0.1.6 release](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.6).
 2. Put the three files directly in `.obsidian/plugins/easy-vaults/` inside the vault. If you use a custom Obsidian configuration folder, use its `plugins/easy-vaults/` directory.
 3. Open **Settings → Community plugins** and enable **Easy Vaults**.
 
