@@ -9,6 +9,10 @@ Connect another vault or a local folder and work with its notes from the Obsidia
 > [!IMPORTANT]
 > Easy Vaults runs in Obsidian Desktop for Windows on fixed local NTFS drives. The minimum and tested Obsidian version for 0.1.7 is **1.15.1**.
 
+## Version 0.1.9 preview
+
+The preview adds a vault graph, reversible connections and scoped cleanup. See the [0.1.9 preview release](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.9) for downloads, SHA-256 and the status of regression checks.
+
 ## File Explorer
 
 | | Open a section |
