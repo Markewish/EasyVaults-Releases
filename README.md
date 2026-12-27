@@ -4,14 +4,19 @@
 
 Connect another vault or a local folder and work with its notes from the Obsidian File Explorer you already use. Each connection appears as a card. Opening a linked note takes you to the original file.
 
-[Download Easy Vaults 0.1.7](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.7) · [File Explorer](#file-explorer) · [Compatibility and limits](#compatibility-and-limits)
+[Download Easy Vaults 0.2.0](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.2.0) · [File Explorer](#file-explorer) · [Compatibility and limits](#compatibility-and-limits)
 
 > [!IMPORTANT]
-> Easy Vaults runs in Obsidian Desktop for Windows on fixed local NTFS drives. The minimum and tested Obsidian version for 0.1.7 is **1.15.1**.
+> Easy Vaults runs in Obsidian Desktop for Windows on fixed local NTFS drives. The minimum Obsidian version is **1.15.1**. This release was verified on Obsidian **1.16.2**.
 
-## Version 0.1.9 preview
+## What's new in 0.2.0
 
-The preview adds a vault graph, reversible connections and scoped cleanup. See the [0.1.9 preview release](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.9) for downloads, SHA-256 and the status of regression checks.
+- Save connections for on-demand activation and pause several sources from Connections.
+- Manage disconnects from the graph or File Explorer, with an option to keep the connection in Recovery.
+- Compare unsaved drafts with the saved note, transfer blocks or selections, and save the result from the Markdown preview.
+- Enable the optional Slate theme in Import settings.
+
+See the [Recovery guide](docs/recovery-guide.md) for the comparison workflow and storage locations.
 
 ## File Explorer
 
@@ -26,7 +31,7 @@ The preview adds a vault graph, reversible connections and scoped cleanup. See t
 
 ### Install
 
-1. Download `main.js`, `manifest.json`, and `styles.css` from the [0.1.7 release](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.1.7).
+1. Download `main.js`, `manifest.json`, and `styles.css` from the [0.2.0 release](https://github.com/Markewish/EasyVaults-Releases/releases/tag/0.2.0).
 2. Put the three files directly in `.obsidian/plugins/easy-vaults/` inside the vault. If you use a custom Obsidian configuration folder, use its `plugins/easy-vaults/` directory.
 3. Open **Settings → Community plugins** and enable **Easy Vaults**.
 
@@ -84,7 +89,7 @@ To reuse a custom background, connect the shared library and upload the image un
 
 ### Disconnect and reinstall
 
-- **Disconnect** removes the link and leaves the original files in place. If linked notes are open, use **Close tabs and disconnect**. If there are unsaved edits, the dialog offers **Open Recovery**.
+- Use **Manage connection…** to pause a source, disconnect and keep it in Recovery, or disconnect and forget it. Open tabs and unsaved edits are checked before detaching.
 - **Before uninstalling**, open **Connections → Actions → Prepare for removal…** and choose the links to detach. Easy Vaults saves those connections for reinstall.
 - **After reinstalling**, accept the startup check or open **Connections → Recovery → Check connections**. Review the saved entries and choose what to restore. Easy Vaults can also reopen the shared library if its original folder is accessible.
 - **If the configuration is missing**, use **Find links** and check each detected Windows link against its target. This can recover the connection with default styling.
